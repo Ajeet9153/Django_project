@@ -1,0 +1,42 @@
+/* style.css */
+
+.jumbotron {
+    background-color: #f0f8ff;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: 50px auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.jumbotron h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.jumbotron form {
+    display: flex;
+    flex-direction: column;
+}
+
+.jumbotron input[type="text"],
+.jumbotron input[type="password"] {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.jumbotron input[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.jumbotron input[type="submit"]:hover {
+    background-color: #0056b3;
+}
